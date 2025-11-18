@@ -24,6 +24,9 @@ https://sv.wikipedia.org/wiki/Pimeson#
 [Pion Nucleon](https://www.google.com/search?q=Pion+Nucleon&sca_esv=5046443ecb82d3e7&sxsrf=AE3TifO_cQYzoB-a3usbVy2lbMkTGvEitA%3A1763345724388&ei=PIUaacW4F9eQkdUPquyEuQY&ved=0ahUKEwjFxpLcjviQAxVXSKQEHSo2IWcQ4dUDCBE&uact=5&oq=Pion+Nucleon&gs_lp=Egxnd3Mtd2l6LXNlcnAiDFBpb24gTnVjbGVvbkgAUABYAHAAeAGQAQCYAQCgAQCqAQC4AQPIAQCYAgCgAgCYAwCSBwCgBwCyBwC4BwDCBwDIBwA&sclient=gws-wiz-serp)
 
 
+
+Gluonen (av engelska glue, ’lim’) är den kraftbärande partikeln i teorin för stark växelverkan, den så kallade kvantkromodynamiken. Gluonerna binder samman kvarkar till hadroner, som protonen, neutronen och π-mesonen. Gluonen är elektriskt neutral, har spinn 1 och är masslös.
+
 https://sv.wikipedia.org/wiki/Gluon
 
 <img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/41f02e3f-f45f-4c94-9f6e-61dc4c8d6b6e" />
