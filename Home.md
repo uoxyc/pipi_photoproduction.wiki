@@ -31,3 +31,13 @@ https://sv.wikipedia.org/wiki/Gluon
 
 <img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/41f02e3f-f45f-4c94-9f6e-61dc4c8d6b6e" />
 
+
+https://sv.wikipedia.org/wiki/Stark_växelverkan
+
+https://ru.wikipedia.org/wiki/Сильное_взаимодействие
+
+<img width="500" height="284" alt="image" src="https://github.com/user-attachments/assets/bd320bd5-b073-4b6c-8680-74d77578e5d8" />
+
+<img width="500" height="284" alt="image" src="https://github.com/user-attachments/assets/576e41d1-c134-4052-bb2e-f8ee463d94b5" />
+
+
